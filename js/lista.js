@@ -73,7 +73,7 @@ async function handleExcluir(id, nome) {
   }
 }
 formBusca.addEventListener('submit', (e) => {
-  e.preventDefault(); 
+  e.preventDefault();
   const termo = campoBusca.value.toLowerCase().trim();
   const filtrados = pontos.filter((p) => p.name.toLowerCase().includes(termo));
   render(filtrados);

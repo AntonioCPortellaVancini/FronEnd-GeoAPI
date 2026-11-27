@@ -1,5 +1,5 @@
 
-const id = lerParametro('id'); 
+const id = lerParametro('id');
 
 const elCarregando = document.getElementById('carregando');
 const secaoErro = document.getElementById('secao-erro');
@@ -43,7 +43,7 @@ document.getElementById('btn-excluir').addEventListener('click', async () => {
   if (!confirm(`Excluir "${ponto.name}"?`)) return;
   try {
     await excluirPonto(id);
-    window.location.href = '../index.html'; 
+    window.location.href = '../index.html';
   } catch (e) {
     alert('Erro ao excluir: ' + e.message);
   }

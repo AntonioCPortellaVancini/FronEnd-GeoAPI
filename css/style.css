@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
-
 body {
   font-family: 'Inter', sans-serif;
   margin: 0;
@@ -8,7 +7,6 @@ body {
   background-color: #E1EBD9;
   color: #222;
 }
-
 
 nav {
   margin-bottom: 20px;
@@ -26,7 +24,6 @@ nav a {
 nav a:hover {
   text-decoration: underline;
 }
-
 
 h1 {
   color: #1b5e20;
@@ -65,7 +62,6 @@ button:hover, .botao:hover {
   background-color: #555555;
 }
 
-
 .busca {
   margin: 15px 0;
 }
@@ -76,7 +72,6 @@ button:hover, .botao:hover {
   border: 1px solid #ccc;
   border-radius: 4px;
 }
-
 
 table {
   width: 100%;
@@ -96,13 +91,11 @@ th {
   color: #1b5e20;
 }
 
-
 .acoes {
   display: flex;
   gap: 10px;
   margin-top: 15px;
 }
-
 
 form.formulario {
   max-width: 420px;
@@ -127,7 +120,6 @@ form.formulario input, form.formulario textarea {
   font-size: 14px;
 }
 
-
 dl {
   display: grid;
   grid-template-columns: 100px 1fr;
@@ -147,7 +139,6 @@ dt {
 dd {
   margin: 0;
 }
-
 
 .erro {
   color: #c62828;

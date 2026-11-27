@@ -20,7 +20,7 @@ function preencherFormulario(ponto) {
   }
 }
 function lerFormulario() {
-  const dados = Object.fromEntries(new FormData(form)); 
+  const dados = Object.fromEntries(new FormData(form));
   return {
     ...dados,
     latitude: Number(dados.latitude),
@@ -52,7 +52,7 @@ async function iniciar() {
 }
 
 form.addEventListener('submit', async (e) => {
-  e.preventDefault(); 
+  e.preventDefault();
   mostrarErro('');
 
   if (!form.elements.name.value.trim()) {
@@ -66,11 +66,11 @@ form.addEventListener('submit', async (e) => {
     btnSalvar.disabled = true;
     btnSalvar.textContent = 'Salvando...';
     if (editando) {
-      await atualizarPonto(id, dados);   
+      await atualizarPonto(id, dados);
     } else {
-      await criarPonto(dados);           
+      await criarPonto(dados);
     }
-    window.location.href = '../index.html';   
+    window.location.href = '../index.html';
   } catch (e) {
     mostrarErro(e.message);
     btnSalvar.disabled = false;
