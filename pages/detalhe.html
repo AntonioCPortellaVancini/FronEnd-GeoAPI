@@ -1,24 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Detalhe - Pontos Geográficos</title>
-  <link rel="stylesheet" href="../css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detalhe do Ponto Geográfico</title>
+  <link rel="stylesheet" href="../css/style.css" />
 </head>
 <body>
-
-  <header>
-    <h1>Detalhe do Ponto Geográfico</h1>
-  </header>
+  <!-- Menu de navegação -->
+  <nav>
+    <a href="../index.html">Lista de Pontos</a>
+    <a href="formulario.html">Novo ponto</a>
+  </nav>
 
   <main>
-    <!-- Exibição detalhada de um ponto geográfico -->
-  </main>
+    <p class="info" id="carregando">Carregando...</p>
 
-  <footer>
-    <!-- Rodapé -->
-  </footer>
+    <!-- Seção de erro caso não encontre o ponto -->
+    <section class="escondido" id="secao-erro">
+      <p class="erro" id="erro"></p>
+      <a href="../index.html">← Voltar para a lista</a>
+    </section>
+
+    <!-- Seção de detalhes do ponto -->
+    <section class="escondido" id="secao-detalhe">
+      <a href="../index.html">← Voltar</a>
+      <h1 id="nome"></h1>
+      <dl>
+        <dt>Latitude</dt><dd id="latitude"></dd>
+        <dt>Longitude</dt><dd id="longitude"></dd>
+        <dt>Descrição</dt><dd id="descricao"></dd>
+      </dl>
+      <div class="acoes">
+        <a href="#" class="botao" id="btn-editar">Editar</a>
+        <button class="botao-excluir" id="btn-excluir">Excluir</button>
+      </div>
+    </section>
+  </main>
 
   <script src="../js/api.js"></script>
   <script src="../js/detalhe.js"></script>

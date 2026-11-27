@@ -1,24 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Formulário - Pontos Geográficos</title>
-  <link rel="stylesheet" href="../css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ponto Geográfico</title>
+  <link rel="stylesheet" href="../css/style.css" />
 </head>
 <body>
-
-  <header>
-    <h1>Cadastrar / Editar Ponto Geográfico</h1>
-  </header>
+  <!-- Menu de navegação -->
+  <nav>
+    <a href="../index.html">Lista de Pontos</a>
+    <a href="formulario.html" id="link-novo">Novo ponto</a>
+  </nav>
 
   <main>
-    <!-- Formulário de cadastro e edição -->
-  </main>
+    <p class="info escondido" id="carregando">Carregando ponto...</p>
 
-  <footer>
-    <!-- Rodapé -->
-  </footer>
+    <section class="escondido" id="secao-form">
+      <h1 id="titulo">Novo ponto</h1>
+
+      <p class="erro escondido" id="erro"></p>
+
+      <form class="formulario" id="form-ponto">
+        <label>
+          Nome *
+          <input name="name" maxlength="100" required placeholder="Ex: Praça Central" />
+        </label>
+
+        <label>
+          Descrição
+          <textarea name="description" rows="3" maxlength="255" placeholder="Descrição opcional..."></textarea>
+        </label>
+
+        <label>
+          Latitude * (-90 a 90)
+          <input name="latitude" type="number" step="any" min="-90" max="90" required placeholder="Ex: -28.2825" />
+        </label>
+
+        <label>
+          Longitude * (-180 a 180)
+          <input name="longitude" type="number" step="any" min="-180" max="180" required placeholder="Ex: -52.7869" />
+        </label>
+
+        <div class="acoes">
+          <button type="submit" id="btn-salvar">Cadastrar</button>
+          <a href="../index.html" class="botao botao-secundario">Cancelar</a>
+        </div>
+      </form>
+    </section>
+  </main>
 
   <script src="../js/api.js"></script>
   <script src="../js/formulario.js"></script>

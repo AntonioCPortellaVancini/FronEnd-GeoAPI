@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Estilo geral da página */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #E1EBD9;
+  color: #222;
+}
+
+/* Menu de navegação */
+nav {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #2e7d32;
+}
+
+nav a {
+  text-decoration: none;
+  color: #2e7d32;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Título e botões */
+h1 {
+  color: #1b5e20;
+  margin-bottom: 15px;
+}
+
+button, .botao {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 14px;
+  display: inline-block;
+}
+
+button:hover, .botao:hover {
+  background-color: #1b5e20;
+}
+
+.botao-excluir {
+  background-color: #c62828;
+}
+
+.botao-excluir:hover {
+  background-color: #8e0000;
+}
+
+.botao-secundario {
+  background-color: #757575;
+}
+
+.botao-secundario:hover {
+  background-color: #555555;
+}
+
+/* Campo de busca da listagem */
+.busca {
+  margin: 15px 0;
+}
+
+.busca input {
+  padding: 6px 8px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Tabela simples */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #e8f5e9;
+  color: #1b5e20;
+}
+
+/* Ações / botões lado a lado */
+.acoes {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* Formulário simples */
+form.formulario {
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+form.formulario label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+form.formulario input, form.formulario textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+/* Detalhes do ponto (lista dl/dt/dd do professor) */
+dl {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 8px;
+  background-color: white;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin: 15px 0;
+}
+
+dt {
+  font-weight: bold;
+  color: #1b5e20;
+}
+
+dd {
+  margin: 0;
+}
+
+/* Mensagens de status */
+.erro {
+  color: #c62828;
+  font-weight: bold;
+}
+
+.escondido {
+  display: none;
+}
