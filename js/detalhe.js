@@ -1,9 +1,5 @@
-// =====================================================================
-// detalhe.js — READ (um ponto) + DELETE
-// URL esperada: detalhe.html?id=3
-// =====================================================================
 
-const id = lerParametro('id'); // no React: const { id } = useParams();
+const id = lerParametro('id'); 
 
 const elCarregando = document.getElementById('carregando');
 const secaoErro = document.getElementById('secao-erro');
@@ -47,7 +43,7 @@ document.getElementById('btn-excluir').addEventListener('click', async () => {
   if (!confirm(`Excluir "${ponto.name}"?`)) return;
   try {
     await excluirPonto(id);
-    window.location.href = '../index.html'; // volta para a lista
+    window.location.href = '../index.html'; 
   } catch (e) {
     alert('Erro ao excluir: ' + e.message);
   }

@@ -1,8 +1,3 @@
-// =====================================================================
-// formulario.js — CREATE e UPDATE na MESMA página.
-//   formulario.html        -> modo criação (POST)
-//   formulario.html?id=3   -> modo edição  (PUT)
-// =====================================================================
 
 const id = lerParametro('id');
 const editando = Boolean(id);
@@ -19,18 +14,13 @@ function mostrarErro(mensagem) {
   elErro.textContent = mensagem;
   mostrar(elErro, Boolean(mensagem));
 }
-
-// Preenche os campos usando o atributo "name" de cada input
-// (no React era o estado "form" ligado ao value de cada input)
 function preencherFormulario(ponto) {
   for (const campo of ['name', 'description', 'latitude', 'longitude']) {
     form.elements[campo].value = ponto[campo] ?? '';
   }
 }
-
-// Lê os campos do formulário e devolve um objeto pronto para a API
 function lerFormulario() {
-  const dados = Object.fromEntries(new FormData(form)); // { name: '...', description: '...', ... }
+  const dados = Object.fromEntries(new FormData(form)); 
   return {
     ...dados,
     latitude: Number(dados.latitude),
@@ -62,7 +52,7 @@ async function iniciar() {
 }
 
 form.addEventListener('submit', async (e) => {
-  e.preventDefault(); // impede o navegador de recarregar a página
+  e.preventDefault(); 
   mostrarErro('');
 
   if (!form.elements.name.value.trim()) {
@@ -76,11 +66,11 @@ form.addEventListener('submit', async (e) => {
     btnSalvar.disabled = true;
     btnSalvar.textContent = 'Salvando...';
     if (editando) {
-      await atualizarPonto(id, dados);   // PUT
+      await atualizarPonto(id, dados);   
     } else {
-      await criarPonto(dados);           // POST
+      await criarPonto(dados);           
     }
-    window.location.href = '../index.html';   // volta para a lista
+    window.location.href = '../index.html';   
   } catch (e) {
     mostrarErro(e.message);
     btnSalvar.disabled = false;
