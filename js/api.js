@@ -1,4 +1,4 @@
-const API_URL = 'https://geopoint-6x4u.onrender.com';
+const API_URL = 'https://geopoint-api-lvlo.onrender.com';
 
 async function requisicao(caminho, opcoes = {}) {
   const resposta = await fetch(`${API_URL}${caminho}`, {
