@@ -28,8 +28,8 @@ O frontend consome uma API já publicada. Não é necessário rodar nenhum backe
 
 ## API
 
-- **Base URL:** `https://geopoint-6x4u.onrender.com`
-- **Recurso:** `https://geopoint-6x4u.onrender.com/api/points`
+- **Base URL:** `https://geopoint-api-lvlo.onrender.com`
+- **Recurso:** `https://geopoint-api-lvlo.onrender.com/api/points`
 
 | Método | Endpoint | Descrição |
 |---|---|---|
